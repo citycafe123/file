@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>教育實習數位檔案</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel">
+        // 這裡貼入我之前給你的那個「分享優化版」的 React 程式碼內容
+        // 注意：要把最後一行的 export default App 刪掉，改寫成下面這行：
+        // const { useState, useEffect } = React;
+        // const { BookOpen, TrendingUp, UserCircle, Briefcase, ChevronLeft, Upload, ImageIcon, FileText, Plus, Trash2, X, Save, Download, UploadCloud, CheckCircle2, AlertCircle } = lucide;
+        
+        // (為了方便你，我幫你把整段合併好的代碼放在下一個檔案區塊)
+    </script>
+</body>
+</html>
